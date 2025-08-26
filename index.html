@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TechPearl Solutions - Innovative IT Services">
+  <title>TechPearl Solutions</title>
+  <style>
+    /* Global Styles */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f7f9;
+      color: #1a1a1a;
+      line-height: 1.6;
+    }
+    a { text-decoration: none; color: inherit; }
+
+    /* Header */
+    header {
+      background: #0d6efd;
+      color: white;
+      padding: 30px 0;
+      text-align: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    header h1 { margin: 0; font-size: 2.5rem; letter-spacing: 1px; }
+    nav {
+      margin-top: 15px;
+    }
+    nav a {
+      color: white;
+      margin: 0 20px;
+      font-weight: bold;
+      font-size: 1rem;
+      transition: color 0.3s ease;
+    }
+    nav a:hover { color: #ffc107; }
+
+    /* Sections */
+    section {
+      padding: 80px 10%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #0d6efd;
+    }
+    section p { font-size: 1.1rem; }
+
+    /* Buttons */
+    .button {
+      display: inline-block;
+      padding: 12px 25px;
+      margin-top: 20px;
+      border-radius: 6px;
+      background-color: #0d6efd;
+      color: white;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+    .button:hover { background-color: #0056b3; }
+
+    /* Services */
+    .services {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .service-card {
+      background: white;
+      flex: 1 1 30%;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+    .service-card h3 { margin-top: 0; color: #0d6efd; }
+
+    /* Footer */
+    footer {
+      background: #1a1a1a;
+      color: white;
+      text-align: center;
+      padding: 30px 10%;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .services { flex-direction: column; align-items: center; }
+      .service-card { width: 80%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>TechPearl Solutions</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home">
+    <h2>Welcome to TechPearl Solutions</h2>
+    <p>Struggling with tech? We've got the fix! Our expert team provides reliable IT support and innovative solutions tailored to your business.</p>
+    <a href="#services" class="button">Explore Our Services</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>At <strong>TechPearl Solutions</strong>, our passion drives everything we do. We help businesses tackle tech challenges with reliable, practical, and innovative solutions. Whatever your tech needs, we’re here to provide expert guidance and dependable results.</p>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service-card">
+        <h3>Networking</h3>
+        <p>Designing and managing secure, efficient, and scalable networks that keep your business connected.</p>
+      </div>
+      <div class="service-card">
+        <h3>Data Backup & Recovery</h3>
+        <p>Protecting your critical data with reliable backup solutions and fast recovery when you need it most.</p>
+      </div>
+      <div class="service-card">
+        <h3>Graphic Design</h3>
+        <p>Creating visually compelling designs that bring your brand and ideas to life.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@techpearlsolutions.com | Phone: +1 234 567 890</p>
+    <p>Address: 123 Tech Street, Silicon Valley, CA</p>
+    <a href="mailto:info@techpearlsolutions.com" class="button">Email Us</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 TechPearl Solutions. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
